@@ -1,4 +1,4 @@
-// 网站数据 - 通过管理后台更新于 2026/11/17 16:34:22
+// 网站数据 - 通过管理后台更新于 2026/11/30 11:18:13
 
 // 站点配置
 export const siteConfig = {
@@ -128,6 +128,17 @@ export const websiteData = [
       "免费"
     ],
     "icon": "https://icon.nbvil.com/favicon?url=my.dnshe.com"
+  },
+  {
+    "id": 1796008673849,
+    "name": "gname(eu.cc域名)",
+    "description": "07月30日前续期。eu.cc后缀并非 ICANN 批准的顶级域名，而是基于二级域名形式的注册项目，但它在管理、注册、续费及转移等方面具备与顶级域名相同的权限和功能，能够完全满足客户的正常使用需求，不会对业务运营产生任何影响。",
+    "url": "https://assets.gname.com/tld-eu-cc.html#registered",
+    "category": "author",
+    "tags": [
+      "域名"
+    ],
+    "icon": "https://icon.nbvil.com/favicon?url=assets.gname.com"
   },
   {
     "id": 1778078247608,
@@ -505,5 +516,5 @@ export const siteStats = {
   totalSites: websiteData.length,
   totalCategories: categories.length,
   totalTags: [...new Set(websiteData.flatMap(site => site.tags || []))].length,
-  lastUpdated: "2026-11-17"
+  lastUpdated: "2026-11-30"
 };
